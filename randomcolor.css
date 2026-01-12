@@ -1,0 +1,24 @@
+*{
+    text-align: center;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+#btn{
+    height:80px;
+    width:240px;
+    border-radius:20px 130px 40px 60px;
+    background-color: crimson;
+    transition:0.5s;
+    margin:10px;
+}
+#btn:hover{
+    background-color: yellow;
+    transform: scale(1.03);
+}
+#d1{
+    height:400px;
+    width:800px;
+    border:2px solid black;
+    border-radius:20px 90px 10px 30px;
+    padding:60px
+}
